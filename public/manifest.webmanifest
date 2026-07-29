@@ -1,0 +1,13 @@
+{
+  "name": "High School Sneaker Hub",
+  "short_name": "SneakerHub",
+  "description": "Order sneakers from a marketplace built for high school students.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "/app-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
